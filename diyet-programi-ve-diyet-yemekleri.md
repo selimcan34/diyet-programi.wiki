@@ -1,4 +1,4 @@
-Hoşgeldiniz diyet-programi güzel
+Hoşgeldiniz **diyet programı ve diyet yemekleri** güzel
 
 <a href="http://diyetsaglikliyasam.com/category/diyet-listesi/" target="_blank" title="diyet programı">diyet programı</a>  cok önemli bir konudur yalnız bir o kadar önemli olanda nasıl beslenilmesi gerektiğidir.
 
